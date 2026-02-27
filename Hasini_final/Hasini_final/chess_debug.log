@@ -1,0 +1,140 @@
+2026-02-15 15:17:14,669 - WARNING -  * Debugger is active!
+2026-02-15 15:17:14,672 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:17:14,680 - WARNING -  * Debugger is active!
+2026-02-15 15:17:14,683 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:17:15,253 - WARNING -  * Debugger is active!
+2026-02-15 15:17:15,253 - WARNING -  * Debugger is active!
+2026-02-15 15:17:15,256 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:17:35,339 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\backend\\alphabeta_wrapper.py', reloading
+2026-02-15 15:17:35,340 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\backend\\alphabeta_wrapper.py', reloading
+2026-02-15 15:17:35,734 - WARNING -  * Debugger is active!
+2026-02-15 15:17:35,735 - WARNING -  * Debugger is active!
+2026-02-15 15:17:35,737 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:17:35,738 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:17:35,759 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\backend\\alphabeta_wrapper.py', reloading
+2026-02-15 15:17:35,764 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\backend\\alphabeta_wrapper.py', reloading
+2026-02-15 15:17:36,159 - WARNING -  * Debugger is active!
+2026-02-15 15:17:36,161 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:17:36,164 - WARNING -  * Debugger is active!
+2026-02-15 15:17:36,166 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:17:55,497 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-02-15 15:17:55,497 - INFO - [33mPress CTRL+C to quit[0m
+2026-02-15 15:17:55,499 - INFO -  * Restarting with stat
+2026-02-15 15:17:55,798 - WARNING -  * Debugger is active!
+2026-02-15 15:17:55,801 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:20:27,394 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\backend\\app.py', reloading
+2026-02-15 15:20:27,396 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\backend\\app.py', reloading
+2026-02-15 15:20:27,396 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\backend\\app.py', reloading
+2026-02-15 15:20:27,448 - INFO -  * Restarting with stat
+2026-02-15 15:20:27,810 - WARNING -  * Debugger is active!
+2026-02-15 15:20:27,810 - WARNING -  * Debugger is active!
+2026-02-15 15:20:27,812 - WARNING -  * Debugger is active!
+2026-02-15 15:20:27,814 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:20:27,815 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:20:27,815 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:20:27,828 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\backend\\app.py', reloading
+2026-02-15 15:20:28,204 - WARNING -  * Debugger is active!
+2026-02-15 15:20:28,207 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:21:49,757 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-02-15 15:21:49,757 - INFO - [33mPress CTRL+C to quit[0m
+2026-02-15 15:21:49,760 - INFO -  * Restarting with stat
+2026-02-15 15:21:50,065 - WARNING -  * Debugger is active!
+2026-02-15 15:21:50,068 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:27:38,499 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:27:38,900 - WARNING -  * Debugger is active!
+2026-02-15 15:27:38,900 - WARNING -  * Debugger is active!
+2026-02-15 15:27:38,904 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:27:38,904 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:27:46,486 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:27:46,545 - INFO -  * Restarting with stat
+2026-02-15 15:27:46,851 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:27:46,901 - WARNING -  * Debugger is active!
+2026-02-15 15:27:46,903 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:27:46,955 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:27:46,956 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:27:47,235 - WARNING -  * Debugger is active!
+2026-02-15 15:27:47,239 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:27:47,346 - WARNING -  * Debugger is active!
+2026-02-15 15:27:47,346 - WARNING -  * Debugger is active!
+2026-02-15 15:27:47,349 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:27:47,349 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:29:51,425 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:29:51,479 - INFO -  * Restarting with stat
+2026-02-15 15:29:51,758 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:29:51,780 - WARNING -  * Debugger is active!
+2026-02-15 15:29:51,782 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:29:51,869 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:29:51,871 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:29:52,087 - WARNING -  * Debugger is active!
+2026-02-15 15:29:52,089 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:29:52,201 - WARNING -  * Debugger is active!
+2026-02-15 15:29:52,202 - WARNING -  * Debugger is active!
+2026-02-15 15:29:52,204 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:29:52,205 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:30:14,866 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:30:14,910 - INFO -  * Restarting with stat
+2026-02-15 15:30:15,172 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:30:15,206 - WARNING -  * Debugger is active!
+2026-02-15 15:30:15,209 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:30:15,293 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:30:15,295 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:30:15,491 - WARNING -  * Debugger is active!
+2026-02-15 15:30:15,494 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:30:15,610 - WARNING -  * Debugger is active!
+2026-02-15 15:30:15,610 - WARNING -  * Debugger is active!
+2026-02-15 15:30:15,613 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:30:15,615 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:39:18,603 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:39:18,656 - INFO -  * Restarting with stat
+2026-02-15 15:39:18,985 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:39:19,112 - WARNING -  * Debugger is active!
+2026-02-15 15:39:19,114 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:39:19,116 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:39:19,146 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:39:19,493 - WARNING -  * Debugger is active!
+2026-02-15 15:39:19,499 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:39:19,606 - WARNING -  * Debugger is active!
+2026-02-15 15:39:19,610 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:39:19,648 - WARNING -  * Debugger is active!
+2026-02-15 15:39:19,652 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:39:35,213 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:39:35,263 - INFO -  * Restarting with stat
+2026-02-15 15:39:35,614 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:39:35,705 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:39:35,740 - WARNING -  * Debugger is active!
+2026-02-15 15:39:35,744 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:39:35,745 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:39:36,143 - WARNING -  * Debugger is active!
+2026-02-15 15:39:36,147 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:39:36,206 - WARNING -  * Debugger is active!
+2026-02-15 15:39:36,209 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:39:36,253 - WARNING -  * Debugger is active!
+2026-02-15 15:39:36,257 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:39:48,828 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:39:48,889 - INFO -  * Restarting with stat
+2026-02-15 15:39:49,221 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:39:49,292 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:39:49,330 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:39:49,402 - WARNING -  * Debugger is active!
+2026-02-15 15:39:49,407 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:39:49,744 - WARNING -  * Debugger is active!
+2026-02-15 15:39:49,750 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:39:49,807 - WARNING -  * Debugger is active!
+2026-02-15 15:39:49,812 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:39:49,846 - WARNING -  * Debugger is active!
+2026-02-15 15:39:49,851 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:39:50,773 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:39:50,837 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:39:50,873 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:39:51,276 - WARNING -  * Debugger is active!
+2026-02-15 15:39:51,281 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:39:51,330 - WARNING -  * Debugger is active!
+2026-02-15 15:39:51,335 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:39:51,370 - WARNING -  * Debugger is active!
+2026-02-15 15:39:51,374 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:39:51,434 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:39:51,490 - INFO -  * Restarting with stat
+2026-02-15 15:39:51,940 - WARNING -  * Debugger is active!
+2026-02-15 15:39:51,944 - INFO -  * Debugger PIN: 145-157-206

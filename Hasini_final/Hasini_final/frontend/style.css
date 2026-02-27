@@ -1,0 +1,439 @@
+/* --- ANIMATIONS & EFFECTS --- */
+@keyframes gradientBG {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse-glow {
+  0% {
+    box-shadow: 0 10px 30px rgba(76, 201, 240, 0.2);
+  }
+
+  50% {
+    box-shadow: 0 10px 40px rgba(76, 201, 240, 0.5);
+  }
+
+  100% {
+    box-shadow: 0 10px 30px rgba(76, 201, 240, 0.2);
+  }
+}
+
+@keyframes shake {
+  0% {
+    transform: translate(1px, 1px) rotate(0deg);
+  }
+
+  10% {
+    transform: translate(-1px, -2px) rotate(-1deg);
+  }
+
+  20% {
+    transform: translate(-3px, 0px) rotate(1deg);
+  }
+
+  30% {
+    transform: translate(3px, 2px) rotate(0deg);
+  }
+
+  40% {
+    transform: translate(1px, -1px) rotate(1deg);
+  }
+
+  50% {
+    transform: translate(-1px, 2px) rotate(-1deg);
+  }
+
+  60% {
+    transform: translate(-3px, 1px) rotate(0deg);
+  }
+
+  70% {
+    transform: translate(3px, 1px) rotate(-1deg);
+  }
+
+  80% {
+    transform: translate(-1px, -1px) rotate(1deg);
+  }
+
+  90% {
+    transform: translate(1px, 2px) rotate(0deg);
+  }
+
+  100% {
+    transform: translate(1px, -2px) rotate(-1deg);
+  }
+}
+
+@keyframes pulse-red {
+  0% {
+    box-shadow: 0 0 0 0 rgba(255, 0, 0, 0.7);
+  }
+
+  70% {
+    box-shadow: 0 0 0 10px rgba(255, 0, 0, 0);
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 0, 0, 0);
+  }
+}
+
+:root {
+  --bg-color: #1a1a2e;
+  --panel-bg: rgba(255, 255, 255, 0.05);
+  --text-primary: #e0e6ed;
+  --text-secondary: #94a3b8;
+  --accent-color: #4cc9f0;
+  --accent-hover: #3a9dc2;
+  --board-light: #eeeed2;
+  --board-dark: #769656;
+  --highlight-legal: rgba(255, 255, 0, 0.4);
+  --highlight-selected: rgba(0, 255, 255, 0.6);
+  --font-family: 'Inter', sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(-45deg, #1a1a2e, #16213e, #0f3460, #e94560);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  color: var(--text-primary);
+  font-family: var(--font-family);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.main-container {
+  display: flex;
+  gap: 40px;
+  padding: 20px;
+  width: 90%;
+  max-width: 1200px;
+  height: 90vh;
+  box-sizing: border-box;
+}
+
+/* --- GAME SECTION (LEFT) --- */
+.game-section {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  animation: fadeInUp 0.8s ease-out forwards;
+  position: relative;
+}
+
+.header h1 {
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: var(--text-primary);
+  letter-spacing: 1px;
+}
+
+/* --- BOARD --- */
+#board {
+  width: 80vh;
+  height: 80vh;
+  max-width: 600px;
+  max-height: 600px;
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  grid-template-rows: repeat(8, 1fr);
+  border: 5px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  animation: pulse-glow 4s infinite ease-in-out;
+  transition: transform 0.1s;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+#board.shaking {
+  animation: shake 0.5s;
+}
+
+.square {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: clamp(24px, 5vw, 48px);
+  cursor: pointer;
+  user-select: none;
+  position: relative;
+}
+
+.white {
+  background-color: var(--board-light);
+  color: black;
+}
+
+.black {
+  background-color: var(--board-dark);
+  color: black;
+}
+
+.selected {
+  box-shadow: inset 0 0 0 4px var(--accent-color);
+}
+
+.legal::after {
+  content: '';
+  width: 20%;
+  height: 20%;
+  background-color: rgba(0, 0, 0, 0.2);
+  border-radius: 50%;
+  position: absolute;
+}
+
+.square:hover {
+  filter: brightness(1.1);
+}
+
+/* --- SIDEBAR (RIGHT) --- */
+.sidebar {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: flex-start;
+  padding-top: 40px;
+  animation: fadeInUp 1s ease-out forwards;
+  animation-delay: 0.2s;
+  opacity: 0;
+  /* Updated by animation */
+}
+
+.panel {
+  background: var(--panel-bg);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.panel h2,
+.panel h3 {
+  margin-top: 0;
+  font-size: 1.2rem;
+  color: var(--accent-color);
+  margin-bottom: 15px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 10px;
+}
+
+.status-indicator {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  padding: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  text-align: center;
+  transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.status-indicator.pulse {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(76, 201, 240, 0.4);
+  background: rgba(76, 201, 240, 0.1);
+}
+
+.stats-group {
+  margin-bottom: 15px;
+}
+
+.stats-group label {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-bottom: 5px;
+}
+
+.stat-value {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.progress-bar-container {
+  width: 100%;
+  height: 8px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 5px;
+}
+
+.progress-bar {
+  height: 100%;
+  background-color: #4caf50;
+  transition: width 0.3s ease;
+}
+
+.progress-bar.cpu {
+  background-color: #f44336;
+}
+
+.stat-subtext {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  text-align: right;
+}
+
+.last-move {
+  font-family: monospace;
+  font-size: 1.1rem;
+}
+
+/* --- BUTTONS --- */
+.controls {
+  margin-top: auto;
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(135deg, var(--accent-color), #3a86ff);
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 4px 15px rgba(76, 201, 240, 0.3);
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-primary::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  transition: 0.5s;
+}
+
+.btn-primary:hover::after {
+  left: 100%;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(76, 201, 240, 0.4);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 900px) {
+  .main-container {
+    flex-direction: column;
+    height: auto;
+    overflow-y: auto;
+  }
+
+  #board {
+    width: 90vw;
+    height: 90vw;
+  }
+
+  .sidebar {
+    width: 100%;
+    padding-top: 0;
+  }
+}
+
+.piece {
+  width: 85%;
+  height: 85%;
+  object-fit: contain;
+  user-select: none;
+  -webkit-user-drag: none;
+  pointer-events: none;
+}
+
+.animating {
+  transition: transform 0.3s ease-in-out;
+  z-index: 100 !important;
+  pointer-events: none;
+  position: absolute;
+}
+
+.in-check {
+  background: radial-gradient(ellipse at center, rgba(255, 0, 0, 0.7) 0%, rgba(255, 0, 0, 0) 70%);
+  animation: pulse-red 2s infinite;
+}
+
+/* --- UTILITY --- */
+.hidden {
+  display: none !important;
+}
+
+/* --- GAME OVER OVERLAY --- */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+  border-radius: 8px;
+}
+
+.overlay-content {
+  text-align: center;
+  padding: 40px;
+  background: var(--panel-bg);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+.overlay-content h2 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: var(--accent-color);
+}
+
+.overlay-content .btn-primary {
+  width: auto;
+  padding: 12px 30px;
+}

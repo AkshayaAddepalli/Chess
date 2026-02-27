@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chess AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="main-container">
+    <!-- LEFT COLUMN: BOARD -->
+    <div class="game-section">
+      <div class="header">
+        <h1>Chess AI</h1>
+      </div>
+      <div id="board" class="board"></div>
+      <div id="gameOverOverlay" class="overlay hidden">
+        <div class="overlay-content">
+          <h2 id="winnerText">Game Over</h2>
+          <button class="btn-primary" onclick="resetGame()">Play Again</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT COLUMN: STATUS & CONTROLS -->
+    <div class="sidebar">
+      <div class="panel status-panel">
+        <h2>Game Status</h2>
+        <div id="status" class="status-indicator">White's Turn</div>
+
+        <div class="stats-group">
+          <label>Evaluation Score</label>
+          <div class="stat-value" id="score">0.00</div>
+        </div>
+
+        <div class="stats-group">
+          <label>Player Advantage</label>
+          <div class="progress-bar-container">
+            <div class="progress-bar" id="playerAdvBar" style="width: 0%"></div>
+          </div>
+          <div class="stat-subtext" id="playerAdv">0.00</div>
+        </div>
+
+        <div class="stats-group">
+          <label>CPU Advantage</label>
+          <div class="progress-bar-container">
+            <div class="progress-bar cpu" id="cpuAdvBar" style="width: 0%"></div>
+          </div>
+          <div class="stat-subtext" id="cpuAdv">0.00</div>
+        </div>
+      </div>
+
+      <!-- MOVE HISTORY (Placeholder for future feature or simple log) -->
+      <div class="panel history-panel">
+        <h3>Last Move</h3>
+        <div id="lastMove" class="last-move">None</div>
+      </div>
+
+      <div class="controls">
+        <button class="btn-primary" onclick="resetGame()">New Game</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
